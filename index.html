@@ -240,6 +240,7 @@
     <span class="menu-label">Menu</span>
     <a href="#today">Today</a>
     <a href="#week" class="week-link">Week 1 — all seven days</a>
+    <a href="#week2" class="week-link">Week 2 — all seven days</a>
     <a href="#other-sites">Other sites</a>
   </nav>
 </div>
@@ -248,10 +249,10 @@
   <header class="top">
     <div class="dateline">
       <span id="headerDate">Sunday, November 22, 2026</span><span class="dot" aria-hidden="true"></span>
-      <span>Week 1 · November 22–28, 2026</span>
+      <span id="headerWeek">Week 1 · November 22–28, 2026</span>
     </div>
     <h1>Family Devotional</h1>
-    <p class="lede">A devotional for the whole family to share together — <strong id="ledeHighlight">today's reading up top</strong>, and every day of Week 1 below, ready to open and read as a family.</p>
+    <p class="lede">A devotional for the whole family to share together — <strong id="ledeHighlight">today's reading up top</strong>, and every day of Weeks 1 and 2 below, ready to open and read as a family.</p>
   </header>
 
   <!-- TODAY -->
@@ -269,8 +270,16 @@
   <p class="week-intro" id="weekIntro">All seven days of the first week are here. Day 1 is today's reading above; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.</p>
   <ul class="plan-list" id="weekList"></ul>
 
+  <!-- WEEK 2 -->
+  <div class="section-head anchor" id="week2">
+    <h2>Week 2</h2>
+    <p>Sunday, November 29 – Saturday, December 5 · tap any day to open it in the reader</p>
+  </div>
+  <p class="week-intro" id="week2Intro">All seven days of the second week are here; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.</p>
+  <ul class="plan-list" id="week2List"></ul>
+
   <!-- READER — hidden on load so today's devotional is not shown a second time;
-       it appears only when a day is opened from the Week 1 list. -->
+       it appears only when a day is opened from one of the week lists. -->
   <section class="reader anchor" id="reader" aria-label="Devotional reader" hidden>
     <div class="reader-head">
       <div>
@@ -369,7 +378,7 @@
 
   <footer>
     <p>Family Devotional — readings for the whole family to share together at home.</p>
-    <p>Week 1 · November 22–28, 2026</p>
+    <p id="footerWeek">Week 1 · November 22–28, 2026</p>
   </footer>
 </div>
 
@@ -468,11 +477,103 @@
       thought: "This is one of the shortest promises in the Bible, and one of the most comforting for a family. It does not say where a crowd gathers, or where the experts gather, or where everything is done perfectly. It says where two or three gather in his name \u2014 and a family is already that many.\n\nPraying together does not have to be long or fancy. A short prayer before a meal, a few honest words before bed, a quick \u201CLord, help us with this\u201D in a hard moment \u2014 all of it counts. What matters is that the family turns to God together, not just alone. Children who hear their parents pray learn that God is real in a way no lesson can teach.\n\nThere is also a promise tucked inside this verse: when a family gathers in his name, Jesus is there among them. He is not distant from the family\u2019s daily life. He is present in the kitchen, the car, the living room \u2014 wherever two or three of his people gather and call on him together.",
       prayer: "Lord, thank you for being with us whenever we gather in your name. Help us to pray together often \u2014 in good times and hard times \u2014 and to remember that you are always in the middle of our family.",
       action: "Set aside a few minutes tonight to pray together as a family. Let each person pray out loud about one thing \u2014 something they are thankful for, something they are worried about, or someone they want God to help."
+    },
+    {
+      day: 8,
+      date: "Sunday, November 29, 2026",
+      shortDate: "Sun, Nov 29",
+      title: "Honour your father and mother",
+      ref: "Exodus 20:12",
+      verseKJV: "\u201cHonour thy father and thy mother: that thy days may be long upon the land which the LORD thy God giveth thee.\u201d",
+      verseESV: "\u201cHonor your father and your mother, that your days may be long in the land that the LORD your God is giving you.\u201d",
+      verseNLT: "\u201cHonor your father and mother. Then you will live a long, full life in the land the LORD your God is giving you.\u201d",
+      thought: "This is the first commandment that comes with a promise attached \u2014 and it is about the family. God puts honour for parents right at the heart of how His people are meant to live, before the commands about stealing, lying, or killing. That tells a family something important: how children treat their parents matters deeply to God.\n\nHonour looks different at different ages. For a young child, it looks like listening and obeying. For a teenager, it looks like respect even when they disagree. For a grown child, it looks like caring for aging parents and valuing their wisdom. But in every season, honour is about treating parents as people God placed in authority \u2014 not perfectly, but purposefully.\n\nAnd parents have a part in this too. Honour grows in a home where parents are worthy of it \u2014 where they lead with love, admit when they are wrong, and treat their children with the same respect they ask for. When a family practices honour in both directions, the home becomes a place of blessing, just as God promised.",
+      prayer: "Lord, thank you for the gift of our parents and our family. Teach us to honour one another \u2014 children honouring parents, and parents honouring the children you have entrusted to them. Make our home a place where honour is a habit.",
+      action: "Each child finds one way to honour a parent today \u2014 a thank-you, a chore done without being asked, a kind word \u2014 and parents, find one way to honour a child by listening to them fully."
+    },
+    {
+      day: 9,
+      date: "Monday, November 30, 2026",
+      shortDate: "Mon, Nov 30",
+      title: "Serving one another in love",
+      ref: "Galatians 5:13",
+      verseKJV: "\u201cFor, brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another.\u201d",
+      verseESV: "\u201cFor you were called to freedom, brothers. Only do not use your freedom as an opportunity for the flesh, but through love serve one another.\u201d",
+      verseNLT: "\u201cFor you have been called to live in freedom, my brothers and sisters. But don\u2019t use your freedom to satisfy your sinful nature. Instead, use your freedom to serve one another in love.\u201d",
+      thought: "Freedom in a family can easily turn into everyone doing their own thing. Each person looks out for themselves, and the home becomes a place where people happen to live together rather than a family that serves together. Paul says freedom was given for a better purpose: to serve one another in love.\n\nServing at home is rarely grand. It is doing the dishes when it is not your turn. It is helping a sibling with homework. It is giving up the good seat, the last piece, the remote, the quiet afternoon \u2014 not because someone demanded it, but because love chose it. These small acts of service are the daily proof that a family belongs to each other.\n\nA family that serves one another stops keeping score. Nobody is counting who did more or who owes what. Everyone is simply looking for the next way to help. That is what freedom in Christ looks like at home \u2014 not everyone for themselves, but everyone for each other.",
+      prayer: "Lord, you set us free so that we could love and serve each other. Show us today where someone in our family needs help, and give us willing hearts to serve them \u2014 not for thanks, but because we love them.",
+      action: "Each person in the family does one act of service for someone else in the house today, quietly, without being asked and without announcing it."
+    },
+    {
+      day: 10,
+      date: "Tuesday, December 1, 2026",
+      shortDate: "Tue, Dec 1",
+      title: "Let all that you do be done in love",
+      ref: "1 Corinthians 16:14",
+      verseKJV: "\u201cLet all your things be done with charity.\u201d",
+      verseESV: "\u201cLet all that you do be done in love.\u201d",
+      verseNLT: "\u201cAnd do everything with love.\u201d",
+      thought: "This is one of the shortest verses in the Bible \u2014 five words in the English Standard Version \u2014 and it covers everything. Not \"let the big things be done in love.\" Not \"let the church things be done in love.\" Let all that you do be done in love. Every chore, every conversation, every correction, every game, every goodbye in the morning.\n\nThat is a high standard for a family, because family life is full of ordinary moments that do not feel like love moments. Making lunches. Sitting in traffic. Settling the same argument for the tenth time. But those ordinary moments are exactly where love is most needed \u2014 and most visible. A family that does the small things with love is building something strong.\n\nThe test is simple enough for the youngest child to use: before I do this, am I doing it in love? If the answer is no, the action is not ready yet. A home where everything is done in love will not be a perfect home. But it will be a warm one \u2014 and everyone who walks through its door will feel the difference.",
+      prayer: "Lord, help us do everything in love today \u2014 the chores, the conversations, the hard moments and the easy ones. Let love be the reason behind what we do, not frustration or habit.",
+      action: "Pick one ordinary family task today \u2014 a meal, a cleanup, a ride \u2014 and do it together with love on purpose, noticing how different it feels when love is the reason."
+    },
+    {
+      day: 11,
+      date: "Wednesday, December 2, 2026",
+      shortDate: "Wed, Dec 2",
+      title: "Speaking truth in love",
+      ref: "Ephesians 4:15",
+      verseKJV: "\u201cBut speaking the truth in love, may grow up into him in all things, which is the head, even Christ:\u201d",
+      verseESV: "\u201cRather, speaking the truth in love, we are to grow up in every way into him who is the head, into Christ,\u201d",
+      verseNLT: "\u201cInstead, we will speak the truth in love, growing in every way more and more like Christ, who is the head of his body, the church.\u201d",
+      thought: "Every family has hard things that need to be said. A child needs to hear that a choice was wrong. A parent needs to hear that something hurt. A sibling needs to be told the truth about how their words landed. The question is never whether the truth should be spoken \u2014 it is how.\n\nTruth without love is a weapon. It wins the argument and wounds the person. Love without truth is not really love at all \u2014 it lets someone keep walking the wrong way because speaking up feels uncomfortable. God asks His families for both: truth spoken in love.\n\nWhen a family learns this, hard conversations stop being fights and start being growth. Children learn they can tell the truth at home and be heard. Parents learn they can correct without crushing. Everyone grows up \u2014 not just older, but more like Christ, who always spoke the truth and always spoke it in love.",
+      prayer: "Lord, teach us to speak the truth to each other in love. Give us courage to say what needs saying, and gentleness to say it in a way that helps, not hurts. Grow us up together into Christ.",
+      action: "If there is something true that needs to be said in the family, say it today \u2014 kindly, honestly, and in love \u2014 and listen the same way when someone says something true to you."
+    },
+    {
+      day: 12,
+      date: "Thursday, December 3, 2026",
+      shortDate: "Thu, Dec 3",
+      title: "Bear one another\u2019s burdens",
+      ref: "Galatians 6:2",
+      verseKJV: "\u201cBear ye one another\u2019s burdens, and so fulfil the law of Christ.\u201d",
+      verseESV: "\u201cBear one another\u2019s burdens, and so fulfill the law of Christ.\u201d",
+      verseNLT: "\u201cShare each other\u2019s burdens, and in this way obey the law of Christ.\u201d",
+      thought: "Everyone in a family carries something heavy sometimes. A child carries worry about school or friends. A parent carries pressure from work or money. A grandparent carries the weight of aging. Often, the people under one roof are each carrying their load alone \u2014 in the same house, side by side, but separately.\n\nThis verse says that is not how it is meant to be. A family bears burdens together. That can mean listening without fixing, sitting with someone who is sad, praying for someone who is struggling, or simply carrying a practical load so a tired person can rest. Bearing a burden does not always mean solving it. Sometimes it just means refusing to let someone carry it alone.\n\nWhen a family shares its burdens, something powerful happens: the load gets lighter for the one who was carrying it, and the whole family grows closer. This is how a family fulfills the law of Christ \u2014 not by being perfect, but by loving each other enough to help carry the weight.",
+      prayer: "Lord, show us the burdens each of us is carrying right now. Help us not to hide them from each other, and give us willing hands to help carry them together, the way you carry ours.",
+      action: "Each person shares one burden they are carrying right now \u2014 something heavy, worrying, or hard \u2014 and the family prays for it together, out loud, by name."
+    },
+    {
+      day: 13,
+      date: "Friday, December 4, 2026",
+      shortDate: "Fri, Dec 4",
+      title: "Let the peace of Christ rule",
+      ref: "Colossians 3:15",
+      verseKJV: "\u201cAnd let the peace of God rule in your hearts, to the which also ye are called in one body; and be ye thankful.\u201d",
+      verseESV: "\u201cAnd let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful.\u201d",
+      verseNLT: "\u201cAnd let the peace that comes from Christ rule in your hearts. For as members of one body you are called to live in peace. And always be thankful.\u201d",
+      thought: "A home has a temperature. Some homes feel tense the moment you walk in \u2014 everyone on edge, voices sharp, the smallest thing setting off an argument. Other homes feel peaceful, even when life is busy. The difference is often not the circumstances. It is what is ruling in the hearts of the people who live there.\n\nPaul says to let the peace of Christ rule. \"Rule\" is a strong word \u2014 it means to be in charge, to call the shots, to settle disputes. When Christ\u2019s peace is ruling a family\u2019s hearts, it settles arguments before they explode. It keeps a bad morning from becoming a bad day. It reminds everyone that they are one body, called to live in peace together.\n\nThat peace does not come from everyone getting their way. It comes from everyone letting Christ have His way in their hearts. And it ends with thankfulness \u2014 because a peaceful home is a gift worth thanking God for, every single day.",
+      prayer: "Lord, let your peace rule in our hearts and in our home. When tempers rise or tension grows, remind us that we are one family, called to live in peace. And make us thankful for the peace you give.",
+      action: "When tension rises in the family today, pause together before reacting, take a breath, and let one person pray a short prayer for peace before anyone speaks again."
+    },
+    {
+      day: 14,
+      date: "Saturday, December 5, 2026",
+      shortDate: "Sat, Dec 5",
+      title: "Dwelling together in unity",
+      ref: "Psalm 133:1",
+      verseKJV: "\u201cBehold, how good and how pleasant it is for brethren to dwell together in unity!\u201d",
+      verseESV: "\u201cBehold, how good and pleasant it is when brothers dwell in unity!\u201d",
+      verseNLT: "\u201cHow wonderful and pleasant it is when brothers live together in harmony!\u201d",
+      thought: "This week began with honouring parents and ends here: a family dwelling together in unity. Unity does not mean everyone agrees about everything. A family can disagree about plenty \u2014 what to eat, where to go, how to spend a Saturday \u2014 and still be unified. Unity is deeper than agreement. It is the choice to stay together, to love each other, and to put the family ahead of being right.\n\nDavid calls unity \"good and pleasant\" \u2014 good because God blesses it, and pleasant because it feels like a home should feel. A united family is a refuge in a divided world. Children who grow up in a home where people work through their differences instead of walking away carry that strength with them for the rest of their lives.\n\nThis psalm begins with \"Behold\" \u2014 look at this, pay attention to this. Unity is worth noticing, worth protecting, worth celebrating. A family that dwells together in unity is living proof of what God can do in a home that puts Him first.",
+      prayer: "Lord, thank you for our family. Help us dwell together in unity \u2014 not just agreeing, but loving each other, forgiving each other, and staying together through the good days and the hard ones. Make our unity a blessing to everyone who sees it.",
+      action: "Do something fun together as a family today \u2014 a meal, a game, a walk, a project \u2014 and while you are together, let each person say one thing they love about being part of this family."
     }
   ];
 
   // --- Weekly auto-select: pick the right day from the calendar ---
-  // Week 1 runs Sunday Nov 22 – Saturday Nov 28, 2026. DAYS[0] is Nov 22.
+  // Week 1 runs Sunday Nov 22 – Saturday Nov 28, 2026; Week 2 runs
+  // Sunday Nov 29 – Saturday Dec 5, 2026. DAYS[0] is Nov 22.
   // No daily re-upload needed: the page checks the viewer's local date
   // on open and shows that day's devotional up top.
   var WEEK_START = new Date(2026, 10, 22); // Nov 22, 2026 (local)
@@ -495,6 +596,9 @@
     }
   }
 
+  function weekOfDay(dayNum){ return dayNum <= 7 ? 1 : 2; }
+  var WEEK_RANGES = { 1: "November 22–28, 2026", 2: "November 29 – December 5, 2026" };
+
   function renderChrome(){
     var headerDate = document.getElementById("headerDate");
     if (headerDate) headerDate.textContent = formatLongDate(nowDate);
@@ -503,21 +607,35 @@
     var ledeHighlight = document.getElementById("ledeHighlight");
     var weekIntro = document.getElementById("weekIntro");
     var d = DAYS[TODAY_INDEX];
+    var w = weekOfDay(d.day);
+    var weekLabel = "Week " + w + " · " + WEEK_RANGES[w];
+    var headerWeek = document.getElementById("headerWeek");
+    if (headerWeek) headerWeek.textContent = weekLabel;
+    var footerWeek = document.getElementById("footerWeek");
+    if (footerWeek) footerWeek.textContent = weekLabel;
+    var week2Intro = document.getElementById("week2Intro");
     if (WEEK_MODE === "today") {
       if (heading) heading.textContent = "Today's devotional";
       if (sub) sub.textContent = "Read together in about 10 minutes";
       if (ledeHighlight) ledeHighlight.textContent = "today's reading up top";
-      if (weekIntro) weekIntro.textContent = "All seven days of the first week are here. Day " + d.day + " is today's reading above; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
+      if (weekIntro) weekIntro.textContent = w === 1
+        ? "All seven days of the first week are here. Day " + d.day + " is today's reading above; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together."
+        : "All seven days of the first week are here; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together. This week's readings are in Week 2, just below.";
+      if (week2Intro) week2Intro.textContent = w === 2
+        ? "All seven days of the second week are here. Day " + d.day + " is today's reading above; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together."
+        : "All seven days of the second week are here; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
     } else if (WEEK_MODE === "upcoming") {
       if (heading) heading.textContent = "Coming up — Day 1";
       if (sub) sub.textContent = "Week 1 starts Sunday, November 22 — here's Day 1 to preview";
       if (ledeHighlight) ledeHighlight.textContent = "Day 1 preview up top";
       if (weekIntro) weekIntro.textContent = "All seven days of the first week are here. Week 1 starts Sunday, November 22 — Day 1 is previewed above; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
+      if (week2Intro) week2Intro.textContent = "All seven days of the second week are here too. Week 2 starts Sunday, November 29; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
     } else {
       if (heading) heading.textContent = "Most recent devotional";
-      if (sub) sub.textContent = "Week 1 ended Saturday, November 28 — here's the last day";
+      if (sub) sub.textContent = "Week 2 ended Saturday, December 5 — here's the last day";
       if (ledeHighlight) ledeHighlight.textContent = "the most recent reading up top";
-      if (weekIntro) weekIntro.textContent = "All seven days of the first week are here. Week 1 has finished — Day 7 is shown above as the most recent reading; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
+      if (weekIntro) weekIntro.textContent = "All seven days of the first week are here; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
+      if (week2Intro) week2Intro.textContent = "All seven days of the second week are here. Week 2 has finished — Day 14 is shown above as the most recent reading; tap any day below to open its full devotional — passage, thought, prayer, and an action to do together.";
     }
   }
 
@@ -545,9 +663,9 @@
     var d = DAYS[TODAY_INDEX];
     var el = document.getElementById("todayCard");
     var kicker;
-    if (WEEK_MODE === "today") kicker = 'Today · Day ' + d.day + ' of Week 1';
-    else if (WEEK_MODE === "upcoming") kicker = 'Coming up · Day ' + d.day + ' of Week 1';
-    else kicker = 'Most recent · Day ' + d.day + ' of Week 1';
+    if (WEEK_MODE === "today") kicker = 'Today · Day ' + d.day + ' of Week ' + weekOfDay(d.day);
+    else if (WEEK_MODE === "upcoming") kicker = 'Coming up · Day ' + d.day + ' of Week ' + weekOfDay(d.day);
+    else kicker = 'Most recent · Day ' + d.day + ' of Week ' + weekOfDay(d.day);
     el.setAttribute("aria-label", WEEK_MODE === "today" ? "Today's devotional" : (WEEK_MODE === "upcoming" ? "Coming up — Day 1 devotional" : "Most recent devotional"));
     el.innerHTML =
       '<div class="today-banner"><div class="tb-left"><span class="sun-ic">' + sunSVG + '</span>' +
@@ -557,28 +675,35 @@
       '<div class="today-body">' + devotionalBody(d) + '</div>';
   }
 
-  function renderWeek(){
-    var list = document.getElementById("weekList");
+  function renderWeekList(list, start, count){
+    if (!list) return;
     list.innerHTML = "";
-    DAYS.forEach(function(d, i){
-      var li = document.createElement("li");
-      var isToday = IS_IN_WEEK && i === TODAY_INDEX;
-      if (isToday) li.className = "today";
-      if (i === currentIndex) li.classList.add("selected");
-      li.setAttribute("role","button");
-      li.setAttribute("tabindex","0");
-      li.setAttribute("aria-label","Open Day " + d.day + ": " + d.title);
-      li.innerHTML =
-        '<span class="pn" aria-hidden="true">' + d.day + '</span>' +
-        '<div><div class="pt">Day ' + d.day + ' — ' + esc(d.title) + (isToday ? ' · Today' : '') + '</div>' +
-        '<div class="pr">' + esc(d.date) + ' · ' + esc(d.ref) + '</div></div>' +
-        '<span class="pr-tap">Tap to read →</span>';
-      li.addEventListener("click", function(){ openDay(i, true); });
-      li.addEventListener("keydown", function(e){
-        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDay(i, true); }
-      });
-      list.appendChild(li);
-    });
+    for (var k = 0; k < count; k++){
+      (function(i){
+        var d = DAYS[i];
+        var li = document.createElement("li");
+        var isToday = IS_IN_WEEK && i === TODAY_INDEX;
+        if (isToday) li.className = "today";
+        if (i === currentIndex) li.classList.add("selected");
+        li.setAttribute("role","button");
+        li.setAttribute("tabindex","0");
+        li.setAttribute("aria-label","Open Day " + d.day + ": " + d.title);
+        li.innerHTML =
+          '<span class="pn" aria-hidden="true">' + d.day + '</span>' +
+          '<div><div class="pt">Day ' + d.day + ' — ' + esc(d.title) + (isToday ? ' · Today' : '') + '</div>' +
+          '<div class="pr">' + esc(d.date) + ' · ' + esc(d.ref) + '</div></div>' +
+          '<span class="pr-tap">Tap to read →</span>';
+        li.addEventListener("click", function(){ openDay(i, true); });
+        li.addEventListener("keydown", function(e){
+          if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDay(i, true); }
+        });
+        list.appendChild(li);
+      })(start + k);
+    }
+  }
+  function renderWeek(){
+    renderWeekList(document.getElementById("weekList"), 0, 7);
+    renderWeekList(document.getElementById("week2List"), 7, 7);
   }
 
   function openDay(i, scroll){
@@ -603,10 +728,11 @@
     if (currentIndex < DAYS.length - 1) openDay(currentIndex + 1, true);
   });
   document.getElementById("closeBtn").addEventListener("click", function(){
+    var backTo = currentIndex >= 7 ? "week2" : "week";
     document.getElementById("reader").hidden = true;
     currentIndex = -1;
     renderWeek();
-    document.getElementById("week").scrollIntoView({behavior:"smooth", block:"start"});
+    document.getElementById(backTo).scrollIntoView({behavior:"smooth", block:"start"});
   });
 
   renderChrome();
